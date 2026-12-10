@@ -1,0 +1,35 @@
+/* ----- RESET ----- */
+
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+:root {
+
+    /* CORES */
+    --color-primary: #ED1233;
+    --color-dark: #08090C;
+    --color-light: #FFFFFF;
+    --color-AuracineCard: #17181D;
+    --color-AuracineBorder: #292A30;
+    --color-AuracineGray: #929298;
+    --color-AuracineGrayDark: #303137;
+
+    --font-size-h1: 20px;
+    --font-size-h2: 14px;
+    --font-size-h3: 12px;
+    --font-size-h4: 11px;
+    --font-size-h5: 10px;
+    --font-size-h6: 9px;
+
+    --font-size-body: 11px;
+    --font-size-button: 11px;
+    --font-size-caption: 9px;
+    
+    --font-title: "Inter", sans-serif;
+    --font-body: "Inter", sans-serif;
+
+}

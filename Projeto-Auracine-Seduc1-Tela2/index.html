@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Stacy Sosa">
+    <meta name="description" content="Cinema, desenvolvido no curso de Projetos do SENAI">
+    <title>Auracine</title>
+
+    <link rel="stylesheet" href="./src/style/style.css">
+</head>
+<body>
+
+    <header>
+
+        <div class="logo">
+            <img src="./src/assets/images/LogoAuracine.png" alt="Logo da Auracine">
+            <h2>AURA<span>CINE</span></h2>
+        </div>
+
+        <nav>
+            <a href="">Início</a>
+            <a href="">Filmes</a>
+        </nav>
+
+        <div class="acoes-usuario">
+            <img src="./src/assets/images/LogoPesquisa.png" alt="Pesquisar">
+            <img src="./src/assets/images/LogoUsuario.png" alt="Perfil do usuário">
+        </div>
+
+    </header>
+
+    <main>
+        <section class="etapas">
+
+            <div class="etapa">
+                <span>1</span>
+                <p>Assentos</p>
+            </div>
+
+            <div class="etapa etapa-ativa">
+                <span>2</span>
+                <p>Ingressos</p>
+            </div>
+
+            <div class="etapa">
+                <span>3</span>
+                <p>Bomboniere</p>
+            </div>
+
+            <div class="etapa">
+                <span>4</span>
+                <p>Pagamento</p>
+            </div>
+
+        </section>
+
+        <div class="layout-ingressos">
+
+            <section class="selecao-ingressos">
+
+                <a href="#" class="voltar-filme">
+                    <span>←</span>
+                    Voltar para o filme
+                </a>
+
+                <div class="titulo-ingressos">
+
+                    <span>SUA EXPERIÊNCIA COMEÇA AQUI</span>
+                    <h1>Escolha seus ingressos</h1>
+
+                </div>
+
+                <div class="lista-ingressos">
+
+                    <div class="card-ingresso">
+
+                        <div class="info-ingresso">
+
+                            <div class="icone-ingresso">
+                                <span>▣</span>
+                            </div>
+
+                            <div>
+                                <h3>Inteira</h3>
+                                <p>Ingresso regular</p>
+                            </div>
+
+                        </div>
+
+                        <div class="controle-ingresso">
+
+                            <span class="preco-ingresso">R$ 48,00</span>
+
+                            <button class="btn-quantidade" type="button">
+                                −
+                            </button>
+
+                            <span class="quantidade">0</span>
+
+                            <button class="btn-quantidade adicionar" type="button">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <div class="card-ingresso">
+
+                        <div class="info-ingresso">
+
+                            <div class="icone-ingresso">
+                                <span>▣</span>
+                            </div>
+
+                            <div>
+                                <h3>Meia-entrada</h3>
+                                <p>Necessário apresentar comprovante</p>
+                            </div>
+
+                        </div>
+
+                        <div class="controle-ingresso">
+
+                            <span class="preco-ingresso">R$ 24,00</span>
+
+                            <button class="btn-quantidade" type="button">
+                                −
+                            </button>
+
+                            <span class="quantidade">2</span>
+
+                            <button class="btn-quantidade adicionar" type="button">
+                                +
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <div class="aviso-ingresso">
+
+                    <span>ⓘ</span>
+                    <p>
+                        A meia-entrada está disponível para estudantes,
+                        idosos e demais beneficiários previstos em lei.
+                        O comprovante será solicitado na entrada.
+                    </p>
+
+                </div>
+
+            </section>
+
+            <aside class="resumo">
+
+                <h2>Resumo do pedido</h2>
+
+                <div class="filme">
+
+                    <img src="./src/assets/images/LaLaLand-Filme.png"
+                        alt="Capa do filme La La Land: Cantando Estações">
+
+                    <div class="informacoes-filme">
+
+                        <span class="destaque">EM DESTAQUE</span>
+
+                        <h3>La La Land: Cantando Estações</h3>
+
+                        <p>Musical/Romance · 2h 08min</p>
+
+                        <p class="avaliacao">⭐ 8.7 · Livre</p>
+
+                    </div>
+
+                </div>
+
+                <div class="detalhes">
+
+                    <div class="linha-detalhe">
+                        <p>Cinema</p>
+                        <span>Shopping Iguatemi</span>
+                    </div>
+
+                    <div class="linha-detalhe">
+                        <p>Data e horário</p>
+                        <span>Hoje · 19:40</span>
+                    </div>
+
+                    <div class="linha-detalhe">
+                        <p>Sala</p>
+                        <span>04 · Dolby Atmos</span>
+                    </div>
+
+                </div>
+
+                <div class="valores-resumo">
+
+                    <div class="linha-resumo">
+                        <p>Ingresso meia-entrada × 2</p>
+                        <span>R$ 48,00</span>
+                    </div>
+
+                    <div class="linha-resumo">
+                        <p>Taxa de serviço</p>
+                        <span>R$ 6,00</span>
+                    </div>
+
+                </div>
+
+                <div class="total">
+                    <h3>Total</h3>
+                    <h3>R$ 54,00</h3>
+                </div>
+
+                <button class="continuar" type="button">
+                    Continuar para Bomboniere
+                    <span>→</span>
+                </button>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <footer>
+        <button class="voltar" type="button">Voltar</button>
+        <button class="pular" type="button">Pular</button>
+    </footer>
+
+</body>
+</html>
